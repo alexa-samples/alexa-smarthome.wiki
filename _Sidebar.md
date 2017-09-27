@@ -1,7 +1,7 @@
 # [[Home]]
 * [[Change Log]]
 * [[Tools and Resources]]
-  * [[Validation Schema]]
+  * [[Validation Schemas]]
   * [[Sample Messages]]
   * [[Sample Lambda]]
   * [[Sample Async Messaging]]
