@@ -4,7 +4,7 @@
   * [[Validation Schema]]
   * [[Sample Messages]]
   * [[Sample Lambda]]
-  * [[UL Test Plans]]
+  * [[Sample Async Messaging]]
 * [[How To's]]
   * [[How to get your vendor ID]]
   * [[How to get a customer ID]]
