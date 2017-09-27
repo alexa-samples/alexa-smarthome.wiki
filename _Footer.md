@@ -1,0 +1,1 @@
+Questions? Comments? Please add to [Issues](https://github.com/alexa/alexa-smarthome/issues), thanks!
