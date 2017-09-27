@@ -15,7 +15,7 @@ We've been able to write one JSON schema file that describes all types of vNext 
 1. Open [JSON Schema Lint](https://jsonschemalint.com/#/version/draft-04/markup/json) in a new browser window
 1. Ensure that you are using "draft-04" on the top right corner
 1. Copy the entire 3PMessage.json schema into the left "Schema" text box. You should see a message below that says "Schema is valid according to draft-04 (latest)". This means the schema is valid
-1. Now navigate to the [[Sample Requests and Responses]] directory and copy any "response" JSON file contents into the right "Document" text box. You should see a message below that says "Document validates against the schema, spec version draft-04 (latest)". This means the JSON message is valid
+1. Now navigate to the [[Sample Messages]] directory and copy any "response" JSON file contents into the right "Document" text box. You should see a message below that says "Document validates against the schema, spec version draft-04 (latest)". This means the JSON message is valid
 
 Using this method, you can quickly validate, for example, the responses you generate from your Lambda when handling Smart Home directives from Alexa.
 
