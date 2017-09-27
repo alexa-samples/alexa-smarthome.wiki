@@ -4,7 +4,7 @@ This directory contains JSON schema for all possible Alexa Smart Home messages s
 
 ## Overview
 
-You may have seen the previously released [Validation Package](https://github.com/alexa/alexa-smarthome-validation). If you're not familiar with it, please read this [blog post](https://developer.amazon.com/blogs/alexa/post/eaf859ff-043d-48ad-b347-02f755bdae99/validating-smart-home-skill-api-responses). It contains a lot of context for why we built the package, how it's used, and why it is valuable. It is being used by current Smart Home skills.
+You may have seen the previously released v2 [Validation Package](https://github.com/alexa/alexa-smarthome-validation). If you're not familiar with it, please read this [blog post](https://developer.amazon.com/blogs/alexa/post/eaf859ff-043d-48ad-b347-02f755bdae99/validating-smart-home-skill-api-responses). It contains a lot of context for why we built the package, how it's used, and why it is valuable. It is being used by current Smart Home skills.
 
 For the next evolution of our API, we've provided something similar. Instead of programmatically validating Lambda responses, which is programming language dependent, we decided to provide you with [JSON schemas](http://json-schema.org/), which are language agnostic and can be used with any [JSON validator](http://json-schema.org/implementations.html) that is complaint with [JSON Schema Draft 4](https://github.com/json-schema-org/json-schema-spec/wiki/Specification-Links#draft-4).
 
@@ -24,8 +24,8 @@ Using this method, you can quickly validate, for example, the responses you gene
 As with the existing Validation Package, this tool is most useful when you can validate your messages to Alexa in real-time. We show a way to do this with our [[Sample Lambda]] written in Python. Here are the steps we took to the schema validation:
 
 1. From [json-schema.org/software](http://json-schema.org/implementations.html), we found [jsonschema](https://github.com/Julian/jsonschema), a Python implementation of JSON Schema Draft 4. We cloned this implementation and followed instructions to add to our lambda.py
-1. We copied the alexa_smart_home_message_schema.json schema file into the same directory tree as our Lambda
-1. If you've used the current Validation Package, you'll notice that the code to call the JSON schema validator is very similar, i.e. validate(request, response) before returning the response to Alexa
+1. Copy the latest alexa_smart_home_message_schema.json schema file into the same directory tree as the Lambda file
+1. If you've used the v2 Validation Package, you'll notice that the code to call the JSON schema validator is very similar, i.e. validate(request, response) before returning the response to Alexa
 1. If the response fails validation, the error is clearly visible in the CloudWatch logs
 
 You can take the same approach for whatever language or platform you're using.
