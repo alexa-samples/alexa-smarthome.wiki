@@ -1,4 +1,4 @@
-**Location: [/validation-schemas](https://github.com/alexa/alexa-smarthome/tree/master/validation_schemas)**
+**Location: https://github.com/alexa/alexa-smarthome/tree/master/validation_schemas
 
 This directory contains JSON schemas for all possible Alexa Smart Home messages sent by a skill to Alexa. For now, it's all in one JSON schema file. Use this schema to validate your messages before sending to Alexa, both from your Lambda function and your async messaging service.
 
