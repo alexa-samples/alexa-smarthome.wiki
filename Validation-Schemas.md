@@ -2,6 +2,8 @@
 
 This directory contains JSON schema for all possible Alexa Smart Home messages sent by a skill to Alexa. For now, it's all in one JSON schema file. Use this schema to validate your messages before sending to Alexa, both from your Lambda function and your async messaging service.
 
+**NOTE:** This schema is used to validate Smart Home skills only. It does not validate related skills such as those using the [Video Skills API](https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/understanding-the-video-skill-api). If that is a concern for you, please post in [Issues](https://github.com/alexa/alexa-smarthome/issues), thanks!
+
 ## Overview
 
 You may have seen the previously released v2 [Validation Package](https://github.com/alexa/alexa-smarthome-validation). If you're not familiar with it, please read this [blog post](https://developer.amazon.com/blogs/alexa/post/eaf859ff-043d-48ad-b347-02f755bdae99/validating-smart-home-skill-api-responses). It contains a lot of context for why we built the package, how it's used, and why it is valuable. It is being used by current Smart Home skills.
