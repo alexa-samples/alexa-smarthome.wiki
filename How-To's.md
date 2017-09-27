@@ -1,4 +1,4 @@
-This page will provide reference how-to's for common tasks.
+Here are some how-to's for some common debugging tasks:
 
 * [[How to get your vendor ID]]
 * [[How to get a customer ID]]
