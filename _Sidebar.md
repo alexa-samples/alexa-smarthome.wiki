@@ -1,5 +1,6 @@
 # [[Home]]
 * [[Change Log]]
+* [[Build a Working Smart Home Skill in 15 Minutes]]
 * [[Tools and Resources]]
   * [[Validation Schemas]]
   * [[Sample Messages]]
