@@ -10,3 +10,5 @@ To verify an Amazon customer's country setting:
 1. Under Country Settings, ensure that the Current Country is United States
 
 For regular users, this will probably be set correctly because this is related to their own Amazon account and is used for shipping and other contact purposes. This setting is often Unknown for users that developers create for testing, hence need to be updated.
+
+If you have a test account, you can just grab any location from Google Maps, e.g. search for a random location in that country and use the address and phone.
