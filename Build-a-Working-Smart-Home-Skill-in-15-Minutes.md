@@ -116,4 +116,16 @@ Now comes the fun part:
 
 And there you have it, a fully working Smart Home skill. Perhaps it look a little longer than 15 mins, but hopefully it was pretty straightforward. Now that you have a working skill, head on over to our [more comprehensive documentation](https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/overviews/understanding-the-smart-home-skill-api) to learn more about other concepts such as the various capability interfaces and how to send events to Alexa.
 
+# FAQ
+
+1. After following instructions, I can get my skill linked. But after discovery, I don't see any devices.
+
+Did you receive a Discovery directive at your Lambda? If not, then check your Lambda console to confirm if you have enabled the Alexa Smart Home trigger and the Application ID matches your skill ID in the Developer Console.
+
+If you received the Discovery directive, did you send back a valid Discovery response? Please validate the response against the Validation Schema.
+
+If all these check out, post a question by methods below.
+
+# Other Questions
+
 If you have any questions, don't hesitate to ask in our [forums](https://forums.developer.amazon.com/spaces/33/index.html) or post in [Issues](https://github.com/alexa/alexa-smarthome/issues) here. Good luck!
