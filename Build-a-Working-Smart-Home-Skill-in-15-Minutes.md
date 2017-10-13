@@ -120,11 +120,11 @@ And there you have it, a fully working Smart Home skill. Perhaps it look a littl
 
 1. After following instructions, I can get my skill linked. But after discovery, I don't see any devices.
 
-Did you receive a Discovery directive at your Lambda? If not, then check your Lambda console to confirm if you have enabled the Alexa Smart Home trigger and the Application ID matches your skill ID in the Developer Console.
+   Did you receive a Discovery directive at your Lambda? If not, then check your Lambda console to confirm if you have enabled the Alexa Smart Home trigger and the Application ID matches your skill ID in the Developer Console.
 
-If you received the Discovery directive, did you send back a valid Discovery response? Please validate the response against the Validation Schema.
+   If you received the Discovery directive, did you send back a valid Discovery response? Please validate the response against the [[Validation Schemas]].
 
-If all these check out, post a question by methods below.
+   If all these check out, post a question by methods below.
 
 # Other Questions
 
