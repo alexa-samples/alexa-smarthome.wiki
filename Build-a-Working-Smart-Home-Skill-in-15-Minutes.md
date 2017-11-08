@@ -65,20 +65,22 @@ Now let's setup the Lambda function:
 1. Go to Services > Compute > Lambda
 1. Click on Create Function
 1. Step 1: Click on Author from scratch
-1. Step 2: Click on the box on the left of "Lambda" and select Alexa Smart Home
+1. Step 2: Configure your Lambda function
+   * Name = SampleLambdaFunction (or whatever you want)
+   * Role = Create a Custom Role which will launch a new tab. Click Allow to create a new role named lambda_basic_execution and automatically insert this role into the Lambda basic information dialog.
+   * Click Create Function
+1. Step 3: Click Triggers -> Add Trigger and select Alexa Smart Home
    * Application Id = skill ID of your test skill that you noted above
    * Enable trigger = checked
-1. Step 3: Configure your Lambda function
-   * Name* = SampleLambdaFunction (or whatever you want)
-   * Runtime* = Python 3.6
+   * Click Submit
+1. Step 4: Click Configuration
+   * Runtime = Python 3.6
    * Code entry type = Upload a .ZIP file
    * Click on Upload and find the python.zip you created earlier
-   * Handler* = lambda.lambda_handler
-   * Role* = Choose an existing role
-   * Existing role* = lambda_basic_execution
+   * Handler = lambda.lambda_handler
    * Click Next
-   * Click Create function
-   * On the top left corner, note the Lambda ARN
+   * Click Save
+   * On the top right corner, note the Lambda ARN
 
 * Lambda ARN:
 
@@ -96,7 +98,9 @@ Now that you have all the components, let's put everything together. These steps
    * Access Token URI: https://api.amazon.com/auth/o2/token
    * Client Secret: your client secret from LWA noted in a previous step
    * Client Authentication Scheme: HTTP Basic (Recommended)
-   * Click Save or Next
+   * Click Save
+1. Provide Redirect URL's to LWA:
+   * The Configuration page for your Skill lists several Redirect URL's. Open the LWA security profile you created earlier and visit the Web Settings dialog. Provide each of the Redirect URL values from your Skill in the Allowed Return URL's field.
 
 That's it!
 
@@ -110,7 +114,7 @@ Now comes the fun part:
 1. Go to Skills > Your Skills (on the top right corner) and search for your test skill, it should be there with a "devUS" tag
 1. Click on the skill and then click Enable
 1. Log in with the same Amazon credentials when presented with a LWA login page
-1. Allow LWA access, and you should see a message that says your skill has been enabled successfully, close this window to discovery devices. Close that window and you should be presented with a popup asking to discovery devices. Discovery devices
+1. Allow LWA access, and you should see a message that says you can close this window. Close that window and you should be presented with a popup asking to discovery devices. Click Discover Devices.
 1. Go to Smart Home > Devices and you should see several virtual devices
 1. Now with your Alexa device, try "Alexa, turn on switch". In CloudWatch, you should see a PowerController.TurnOn directive come to your Lambda, and see that a PowerController response was sent back to Alexa. That allowed you to hear Alexa respond with "OK".
 
