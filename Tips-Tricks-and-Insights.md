@@ -14,3 +14,45 @@ Chalk talk abstract: Explore how to build Alexa Smart Home skills for smart devi
 * [Alexa groups, routines, device state](https://developer.amazon.com/blogs/alexa/post/0a55ae8a-1f39-411f-a3ca-6a19be80b2f3/now-available-routines-alexa-enabled-groups-and-smart-home-device-state-in-the-amazon-alexa-app)
 * [Works with Amazon Alexa program](https://developer.amazon.com/alexa/works-with-amazon-alexa)
 
+## Build a skill in 5 minutes
+
+* [...more like 15 minutes](https://github.com/alexa/alexa-smarthome/wiki/Build-a-Working-Smart-Home-Skill-in-15-Minutes)
+
+## Lambda best practices
+
+* Use Lambda [versioning and aliases](http://docs.aws.amazon.com/lambda/latest/dg/versioning-aliases.html)
+* Watch out for [limits](http://docs.aws.amazon.com/lambda/latest/dg/limits.html)
+
+# About monitoring
+
+* Use [Amazon CloudWatch](http://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html) and open source tools, e.g. [awslogs](https://github.com/jorgebastida/awslogs)
+
+# Migrating from v2
+
+* Look at the example Lambda in our [GitHub](https://github.com/alexa/alexa-smarthome/wiki/Sample-Lambda) and also check our [migration guide](https://developer.amazon.com/docs/smarthome/smart-home-skill-migration-guide.html)
+
+# It’s all about state
+
+* Handle [ReportState](https://developer.amazon.com/docs/device-apis/alexa-interface.html#reportstate) directives with as much state info as possible
+* [Proactive State Updates (PSU) or ChangeReports](https://developer.amazon.com/docs/device-apis/alexa-interface.html#changereport) mean less traffic to your Lambda
+
+# Tips about device discovery
+
+* Don’t forget the [“Alexa” interface](https://developer.amazon.com/docs/device-apis/alexa-interface.html#discovery) for each endpoint
+* Double check [capability versions](https://developer.amazon.com/docs/device-apis/alexa-discovery.html#capability-versions)
+* Use the right [display category](https://developer.amazon.com/docs/device-apis/alexa-discovery.html#display-categories) for your device; this affects how the Alexa App displays your device
+* For easy debugging and save lookups on your side, store useful data in the [cookie property](https://developer.amazon.com/docs/device-apis/alexa-discovery.html#endpoint-object)
+
+# Send correct messages
+
+* [[Validation Schemas]], use them!
+* Use online validators for quick testing, e.g. [JSON Schema Lint](https://jsonschemalint.com)
+* Enable runtime validation for both Lambda and async messages, e.g. [JSON Schema Libraries](http://json-schema.org/implementations.html)
+
+#
+
+
+
+
+
+
