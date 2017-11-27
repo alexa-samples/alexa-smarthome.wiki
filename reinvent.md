@@ -1,4 +1,6 @@
-# 2017 AWS re:Invent Smart Home Sessions
+# AWS re:Invent Smart Home Sessions
+
+# 2017
 
 ## [ALX316 - How to Build a Backend for an Alexa Smart Home Skill](https://www.portal.reinvent.awsevents.com/connect/sessionDetail.ww?SESSION_ID=16365)
 
