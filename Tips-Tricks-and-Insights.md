@@ -43,6 +43,27 @@ Chalk talk abstract: Explore how to build Alexa Smart Home skills for smart devi
 * In CloudWatch, add a “Last Ingestion Time” column
 * Be sure to redact private content in logs
 
+# Example Lambda log entry
+
+`[INFO]	2017-10-14T04:07:46.731Z	3ae87dda-b095-11e7-a34e-c77fb90d5435`
+`{`
+    `"directive": {`
+        `"header": {`
+            `"messageId": "b7aa9fd5-ea9e-4170-9c39-0cbe4b9a273c",`
+            `"name": "Discover",`
+            `"namespace": "Alexa.Discovery",`
+            `"payloadVersion": "3"`
+        `},`
+        `"payload": {`
+            `"scope": {`
+                `"token": "Atza|<REDACTED>",`
+                `"type": "BearerToken"`
+            `}`
+        `}`
+    `}`
+`}`
+
+
 # Migrating from v2
 
 * Look at the example Lambda in our [GitHub](https://github.com/alexa/alexa-smarthome/wiki/Sample-Lambda) and also check our [migration guide](https://developer.amazon.com/docs/smarthome/smart-home-skill-migration-guide.html)
@@ -73,6 +94,24 @@ Alexa only knows about a device if your skill reports it through the Discovery i
 * [[Validation Schemas]], use them!
 * Use online validators for quick testing, e.g. [JSON Schema Lint](https://jsonschemalint.com)
 * Enable runtime validation for both Lambda and async messages, e.g. [JSON Schema Libraries](http://json-schema.org/implementations.html)
+
+# Async and PSU
+
+* Used for both deferred responses and proactive state updates (PSUs)
+* In AcceptGrant flow, persist LWA tokens with Lambda region so you can send async messages to the Alexa endpoint in the correct region, for example:
+  * LWA access token 1, refresh token 1, TTL 1, device ID 1, NA
+  * LWA access token 2, refresh token 2, TTL 2, device ID 2, EU
+* Preemptively [refresh LWA access tokens](https://developer.amazon.com/docs/login-with-amazon/refresh-token.html). Remember that LWA access tokens expire in 1 hour (first token refreshes in 15 mins), and refresh tokens do not expire
+* Multiple Alexa users can have the same device, so PSUs must be sent for all
+
+# Async and PSU (Honeywell)
+
+* Not only multiple Alexa users, but multiple internal users on the same device
+  * Alexa User 1, Honeywell User 1, TTL 1, device ID 1, NA
+  * Alexa User 2, Honeywell User 2, TTL 2, device ID 1, NA
+* Example of our device event data. Had to fork into multiple POST requests per LWA token (Alexa User) and Honeywell User: `{"sequenceNumber":1071,"event":{"IndoorTemperature":72,"Units":"F","IndoorTemperatureStatus":"Measured","MacId":"00D02DAB5CBE","OccuredAt":"2017-10-18T21:59:07.096Z","Subsystem":"Lcc"},"receivedTime":"2017-10-18T21:59:07.323Z","queuedTime":"2017-10-18T21:59:07.096Z","macId":"00D02DAB5CBE","messageType":"ThermostatIndoorTemperatureEvent"}`
+* Any business logic to interpret your events into Alexa-speak
+* Load peaks—thermostat schedule changeovers (3k events/min to 15k peaks)
 
 # Multi-language support
 
