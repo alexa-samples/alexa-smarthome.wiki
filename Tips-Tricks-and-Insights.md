@@ -29,28 +29,44 @@ Chalk talk abstract: Explore how to build Alexa Smart Home skills for smart devi
 
 ## Lambda best practices
 
+* Lambda is STATELESS!
 * Use Lambda [versioning and aliases](http://docs.aws.amazon.com/lambda/latest/dg/versioning-aliases.html)
+* Set Lambda timeout to 7 seconds or less
 * Watch out for [limits](http://docs.aws.amazon.com/lambda/latest/dg/limits.html)
+* Remember to add monitoring
 
 # About monitoring
 
 * Use [Amazon CloudWatch](http://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html) and open source tools, e.g. [awslogs](https://github.com/jorgebastida/awslogs)
+* In your Lambda, log everything, especially messageIds
+* Set up CloudWatch metrics and alarms
+* In CloudWatch, add a “Last Ingestion Time” column
+* Be sure to redact private content in logs
 
 # Migrating from v2
 
 * Look at the example Lambda in our [GitHub](https://github.com/alexa/alexa-smarthome/wiki/Sample-Lambda) and also check our [migration guide](https://developer.amazon.com/docs/smarthome/smart-home-skill-migration-guide.html)
+* Build adapters and converters
+* Need to support both v2 and v3 directives during the transition period
+* Call v2 Lambda from v3 Lambda
 
 # It’s all about state
 
+* State is very important—user wins, you win
 * Handle [ReportState](https://developer.amazon.com/docs/device-apis/alexa-interface.html#reportstate) directives with as much state info as possible
 * [Proactive State Updates (PSU) or ChangeReports](https://developer.amazon.com/docs/device-apis/alexa-interface.html#changereport) mean less traffic to your Lambda
+* For “Works with Amazon Alexa” certification, all of your endpoints must support PSU for all properties (except endpoints that do not have properties/state)
 
 # Tips about device discovery
 
+Alexa only knows about a device if your skill reports it through the Discovery interface 
 * Don’t forget the [“Alexa” interface](https://developer.amazon.com/docs/device-apis/alexa-interface.html#discovery) for each endpoint
 * Double check [capability versions](https://developer.amazon.com/docs/device-apis/alexa-discovery.html#capability-versions)
 * Use the right [display category](https://developer.amazon.com/docs/device-apis/alexa-discovery.html#display-categories) for your device; this affects how the Alexa App displays your device
+* If no devices or error encountered, return empty endpoints array
+* Use a globally unique endpointId for easy debugging
 * For easy debugging and save lookups on your side, store useful data in the [cookie property](https://developer.amazon.com/docs/device-apis/alexa-discovery.html#endpoint-object)
+* Remember, this is where you declare how you handle state for your device
 
 # Send correct messages
 
