@@ -45,24 +45,23 @@ Chalk talk abstract: Explore how to build Alexa Smart Home skills for smart devi
 
 # Example Lambda log entry
 
-`[INFO]	2017-10-14T04:07:46.731Z	3ae87dda-b095-11e7-a34e-c77fb90d5435`
-`{`
-    `"directive": {`
-        `"header": {`
-            `"messageId": "b7aa9fd5-ea9e-4170-9c39-0cbe4b9a273c",`
-            `"name": "Discover",`
-            `"namespace": "Alexa.Discovery",`
-            `"payloadVersion": "3"`
-        `},`
-        `"payload": {`
-            `"scope": {`
-                `"token": "Atza|<REDACTED>",`
-                `"type": "BearerToken"`
-            `}`
-        `}`
-    `}`
-`}`
-
+`[INFO]	2017-10-14T04:07:46.731Z	3ae87dda-b095-11e7-a34e-c77fb90d5435
+{
+    "directive": {
+        "header": {
+            "messageId": "b7aa9fd5-ea9e-4170-9c39-0cbe4b9a273c",
+            "name": "Discover",
+            "namespace": "Alexa.Discovery",
+            "payloadVersion": "3"
+        },
+        "payload": {
+            "scope": {
+                "token": "Atza|<REDACTED>",
+                "type": "BearerToken"
+            }
+        }
+    }
+}`
 
 # Migrating from v2
 
