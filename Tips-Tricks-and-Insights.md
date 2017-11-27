@@ -49,7 +49,14 @@ Chalk talk abstract: Explore how to build Alexa Smart Home skills for smart devi
 * Use online validators for quick testing, e.g. [JSON Schema Lint](https://jsonschemalint.com)
 * Enable runtime validation for both Lambda and async messages, e.g. [JSON Schema Libraries](http://json-schema.org/implementations.html)
 
-#
+# Multi-language support
+
+* Use the [Skill Management API](https://developer.amazon.com/alexa-skills-kit/smapi) to easily update multi-region skills
+
+# Test, submit, publish, repeat
+
+* Review the [publishing guide](https://developer.amazon.com/docs/smarthome/smart-home-skill-publishing-guide.html)
+
 
 
 
