@@ -1,6 +1,6 @@
 This is the companion wiki to the 2017 AWS re:Invent chalk talk: [ALX327 - Alexa Smart Home](https://www.portal.reinvent.awsevents.com/connect/sessionDetail.ww?SESSION_ID=16501)
 
-Chalk talk abstract: Explore how to build Alexa Smart Home skills for smart devices so you can delight your customers with voice control, routines, and responsive experiences that work across multiple locales. In this session, learn the developer resources available to you today so you can ship a high quality skill quickly and effortlessly. Plenty of tips, tricks, and insights from Alexa Smart Home experts and an experienced Honeywell API evangelist.
+Abstract: Explore how to build Alexa Smart Home skills for smart devices so you can delight your customers with voice control, routines, and responsive experiences that work across multiple locales. In this session, learn the developer resources available to you today so you can ship a high quality skill quickly and effortlessly. Plenty of tips, tricks, and insights from Alexa Smart Home experts and an experienced Honeywell API evangelist.
 
 ## Anatomy of a smart home skill
 
