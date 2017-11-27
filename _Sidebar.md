@@ -13,3 +13,4 @@
   * [[How to get a device serial number]]
   * [[How to get utterance activity keys]]
   * [[How to verify an Amazon customer's country]]
+* [AWS re:Invent Companion Content](https://github.com/alexa/alexa-smarthome/wiki/reinvent)
