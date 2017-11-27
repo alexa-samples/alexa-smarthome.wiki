@@ -8,4 +8,4 @@ For full developer documentation including how to get started and API references
 
 # 2017 AWS re:Invent
 
-In 2017, we held a few sessions at AWS re:Invent, and you'll find the companion content to those sessions [here](https://github.com/alexa/alexa-smarthome/wiki/reinvent)
+In 2017, we held a few sessions at AWS re:Invent, and you'll find the companion content to those sessions [here](https://github.com/alexa/alexa-smarthome/wiki/reinvent).
