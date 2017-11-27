@@ -98,31 +98,39 @@ Alexa only knows about a device if your skill reports it through the Discovery i
 
 * Used for both deferred responses and proactive state updates (PSUs)
 * In AcceptGrant flow, persist LWA tokens with Lambda region so you can send async messages to the Alexa endpoint in the correct region, for example:
-  * LWA access token 1, refresh token 1, TTL 1, device ID 1, NA
-  * LWA access token 2, refresh token 2, TTL 2, device ID 2, EU
+  * `LWA access token 1, refresh token 1, TTL 1, device ID 1, NA`
+  * `LWA access token 2, refresh token 2, TTL 2, device ID 2, EU`
 * Preemptively [refresh LWA access tokens](https://developer.amazon.com/docs/login-with-amazon/refresh-token.html). Remember that LWA access tokens expire in 1 hour (first token refreshes in 15 mins), and refresh tokens do not expire
 * Multiple Alexa users can have the same device, so PSUs must be sent for all
 
 # Async and PSU (Honeywell)
 
 * Not only multiple Alexa users, but multiple internal users on the same device
-  * Alexa User 1, Honeywell User 1, TTL 1, device ID 1, NA
-  * Alexa User 2, Honeywell User 2, TTL 2, device ID 1, NA
+  * `Alexa User 1, Honeywell User 1, TTL 1, device ID 1, NA`
+  * `Alexa User 2, Honeywell User 2, TTL 2, device ID 1, NA`
 * Example of our device event data. Had to fork into multiple POST requests per LWA token (Alexa User) and Honeywell User: `{"sequenceNumber":1071,"event":{"IndoorTemperature":72,"Units":"F","IndoorTemperatureStatus":"Measured","MacId":"00D02DAB5CBE","OccuredAt":"2017-10-18T21:59:07.096Z","Subsystem":"Lcc"},"receivedTime":"2017-10-18T21:59:07.323Z","queuedTime":"2017-10-18T21:59:07.096Z","macId":"00D02DAB5CBE","messageType":"ThermostatIndoorTemperatureEvent"}`
 * Any business logic to interpret your events into Alexa-speak
 * Load peaks—thermostat schedule changeovers (3k events/min to 15k peaks)
 
 # Multi-language support
 
+* Unless absolutely necessary, use one skill with multiple languages
+* OAuth configuration is global
+* Lambda should be the same in all regions
+* You must deploy Lambda in a separate region to support languages in that region
 * Use the [Skill Management API](https://developer.amazon.com/alexa-skills-kit/smapi) to easily update multi-region skills
 
 # Test, submit, publish, repeat
 
 * Review the [publishing guide](https://developer.amazon.com/docs/smarthome/smart-home-skill-publishing-guide.html)
+* Use the [beta testing tool](https://developer.amazon.com/docs/custom-skills/skills-beta-testing-for-alexa-skills.html) to invite testers for your skill
+* Maintain and provide a test user account with live devices
+* Provide the above test user account credentials in testing instructions for every certification cycle
+* Maintain at least two production Lambdas so you can switch back and forth as the skill gets updated and certified
 
+# More help?
 
-
-
-
-
-
+* Documentation: http://alexa.design/smarthome
+* This GitHub repo: (https://github.com/alexa/alexa-smarthome)
+* Slack: alexasmarthome.slack.com
+* Forums: https://forums.developer.amazon.com/spaces/33/index.html
