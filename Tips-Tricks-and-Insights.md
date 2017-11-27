@@ -9,14 +9,23 @@ Chalk talk abstract: Explore how to build Alexa Smart Home skills for smart devi
 
 ## Why build a smart home skill?
 
-* [Developing smart home skills for multiple languages and regions](https://developer.amazon.com/docs/smarthome/develop-smart-home-skills-in-multiple-languages.html)
-* [Best practices for the Alexa App with Smart Home](https://developer.amazon.com/docs/smarthome/best-practices-for-the-alexa-app.html)
-* [Alexa groups, routines, device state](https://developer.amazon.com/blogs/alexa/post/0a55ae8a-1f39-411f-a3ca-6a19be80b2f3/now-available-routines-alexa-enabled-groups-and-smart-home-device-state-in-the-amazon-alexa-app)
-* [Works with Amazon Alexa program](https://developer.amazon.com/alexa/works-with-amazon-alexa)
+* Delightful, natural voice user experience
+* Alexa takes care of speech across [all locales]((https://developer.amazon.com/docs/smarthome/develop-smart-home-skills-in-multiple-languages.html); you just take care of the device
+* Integration with Alexa multi-modal experiences for free, for example: [GUI](https://developer.amazon.com/docs/smarthome/best-practices-for-the-alexa-app.html), [routines](https://developer.amazon.com/blogs/alexa/post/0a55ae8a-1f39-411f-a3ca-6a19be80b2f3/now-available-routines-alexa-enabled-groups-and-smart-home-device-state-in-the-amazon-alexa-app)
+* Leverages your existing services through standard tech, for example: Lambda, OAuth
+* Constantly evolving capabilities and support for new IoT devices
+* Eligible for the [Works with Amazon Alexa (WWAA)](https://developer.amazon.com/alexa/works-with-amazon-alexa) program
 
 ## Build a skill in 5 minutes
 
-* [...more like 15 minutes](https://github.com/alexa/alexa-smarthome/wiki/Build-a-Working-Smart-Home-Skill-in-15-Minutes)
+* More like 15 minutes if you’re starting from scratch
+* Use [guide in GitHub](https://github.com/alexa/alexa-smarthome/wiki/Build-a-Working-Smart-Home-Skill-in-15-Minutes)
+* For this chalk talk, we’ll just walk through the five easy steps with an already created skill
+1. Set up Login with Amazon (LWA)
+1. Create the skill
+1. Create the Lambda function
+1. Configure the skill
+1. Test directives and proactive state updates
 
 ## Lambda best practices
 
