@@ -6,6 +6,6 @@ Please refer to the menu on the right for content available in this repository.
 
 For full developer documentation including how to get started and API references, please visit the [Alexa Smart Home developer pages](https://developer.amazon.com/alexa/smart-home).
 
-# AWS re:Invent
+# 2017 AWS re:Invent
 
-[2017 AWS re:Invent content](https://github.com/alexa/alexa-smarthome/wiki/reinvent)
+In 2017, we held a few sessions at AWS re:Invent, and you'll find the companion content to those sessions [here](https://github.com/alexa/alexa-smarthome/wiki/reinvent)
