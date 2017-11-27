@@ -6,6 +6,7 @@
   * [[Sample Messages]]
   * [[Sample Lambda]]
   * [[Sample Async Messaging]]
+  * [[Tips Tricks and Insights]]
 * [[How To's]]
   * [[How to get your vendor ID]]
   * [[How to get a customer ID]]
