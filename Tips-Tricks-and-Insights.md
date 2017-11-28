@@ -35,7 +35,7 @@ Abstract: Explore how to build Alexa Smart Home skills for smart devices so you 
 * Watch out for [limits](http://docs.aws.amazon.com/lambda/latest/dg/limits.html)
 * Remember to add monitoring
 
-# About monitoring
+## About monitoring
 
 * Use [Amazon CloudWatch](http://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html) and open source tools, e.g. [awslogs](https://github.com/jorgebastida/awslogs)
 * In your Lambda, log everything, especially messageIds
@@ -43,7 +43,7 @@ Abstract: Explore how to build Alexa Smart Home skills for smart devices so you 
 * In CloudWatch, add a “Last Ingestion Time” column
 * Be sure to redact private content in logs
 
-# Example Lambda log entry
+## Example Lambda log entry
 
 `[INFO]	2017-10-14T04:07:46.731Z	3ae87dda-b095-11e7-a34e-c77fb90d5435
 {
@@ -63,21 +63,21 @@ Abstract: Explore how to build Alexa Smart Home skills for smart devices so you 
     }
 }`
 
-# Migrating from v2
+## Migrating from v2
 
 * Look at the example Lambda in our [GitHub](https://github.com/alexa/alexa-smarthome/wiki/Sample-Lambda) and also check our [migration guide](https://developer.amazon.com/docs/smarthome/smart-home-skill-migration-guide.html)
 * Build adapters and converters
 * Need to support both v2 and v3 directives during the transition period
 * Call v2 Lambda from v3 Lambda
 
-# It’s all about state
+## It’s all about state
 
 * State is very important—user wins, you win
 * Handle [ReportState](https://developer.amazon.com/docs/device-apis/alexa-interface.html#reportstate) directives with as much state info as possible
 * [Proactive State Updates (PSU) or ChangeReports](https://developer.amazon.com/docs/device-apis/alexa-interface.html#changereport) mean less traffic to your Lambda
 * For “Works with Amazon Alexa” certification, all of your endpoints must support PSU for all properties (except endpoints that do not have properties/state)
 
-# Tips about device discovery
+## Tips about device discovery
 
 Alexa only knows about a device if your skill reports it through the Discovery interface 
 * Don’t forget the [“Alexa” interface](https://developer.amazon.com/docs/device-apis/alexa-interface.html#discovery) for each endpoint
@@ -88,13 +88,13 @@ Alexa only knows about a device if your skill reports it through the Discovery i
 * For easy debugging and save lookups on your side, store useful data in the [cookie property](https://developer.amazon.com/docs/device-apis/alexa-discovery.html#endpoint-object)
 * Remember, this is where you declare how you handle state for your device
 
-# Send correct messages
+## Send correct messages
 
 * [[Validation Schemas]], use them!
 * Use online validators for quick testing, e.g. [JSON Schema Lint](https://jsonschemalint.com)
 * Enable runtime validation for both Lambda and async messages, e.g. [JSON Schema Libraries](http://json-schema.org/implementations.html)
 
-# Async and PSU
+## Async and PSU
 
 * Used for both deferred responses and proactive state updates (PSUs)
 * In AcceptGrant flow, persist LWA tokens with Lambda region so you can send async messages to the Alexa endpoint in the correct region, for example:
@@ -103,7 +103,7 @@ Alexa only knows about a device if your skill reports it through the Discovery i
 * Preemptively [refresh LWA access tokens](https://developer.amazon.com/docs/login-with-amazon/refresh-token.html). Remember that LWA access tokens expire in 1 hour (first token refreshes in 15 mins), and refresh tokens do not expire
 * Multiple Alexa users can have the same device, so PSUs must be sent for all
 
-# Async and PSU (Honeywell)
+## Async and PSU (Honeywell)
 
 * Not only multiple Alexa users, but multiple internal users on the same device
   * `Alexa User 1, Honeywell User 1, TTL 1, device ID 1, NA`
@@ -112,7 +112,7 @@ Alexa only knows about a device if your skill reports it through the Discovery i
 * Any business logic to interpret your events into Alexa-speak
 * Load peaks—thermostat schedule changeovers (3k events/min to 15k peaks)
 
-# Multi-language support
+## Multi-language support
 
 * Unless absolutely necessary, use one skill with multiple languages
 * OAuth configuration is global
@@ -120,7 +120,7 @@ Alexa only knows about a device if your skill reports it through the Discovery i
 * You must deploy Lambda in a separate region to support languages in that region
 * Use the [Skill Management API](https://developer.amazon.com/alexa-skills-kit/smapi) to easily update multi-region skills
 
-# Test, submit, publish, repeat
+## Test, submit, publish, repeat
 
 * Review the [publishing guide](https://developer.amazon.com/docs/smarthome/smart-home-skill-publishing-guide.html)
 * Use the [beta testing tool](https://developer.amazon.com/docs/custom-skills/skills-beta-testing-for-alexa-skills.html) to invite testers for your skill
@@ -128,7 +128,7 @@ Alexa only knows about a device if your skill reports it through the Discovery i
 * Provide the above test user account credentials in testing instructions for every certification cycle
 * Maintain at least two production Lambdas so you can switch back and forth as the skill gets updated and certified
 
-# More help?
+## Need more help?
 
 * Documentation: http://alexa.design/smarthome
 * This GitHub repo: (https://github.com/alexa/alexa-smarthome)
