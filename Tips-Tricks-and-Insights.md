@@ -2,6 +2,8 @@ This is the companion wiki to the 2017 AWS re:Invent chalk talk: [ALX327 - Alexa
 
 Abstract: Explore how to build Alexa Smart Home skills for smart devices so you can delight your customers with voice control, routines, and responsive experiences that work across multiple locales. In this session, learn the developer resources available to you today so you can ship a high quality skill quickly and effortlessly. Plenty of tips, tricks, and insights from Alexa Smart Home experts and an experienced Honeywell API evangelist.
 
+This wiki is meant to be a living document and will be updated with new tips, tricks, and insight over time.
+
 ## Anatomy of a smart home skill
 
 * [Understand how smart home skills work](https://developer.amazon.com/docs/smarthome/understand-the-smart-home-skill-api.html)
