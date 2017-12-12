@@ -58,7 +58,7 @@ This can't be easier! We've provided you with a sample Lambda function that you 
 1. Clone this repo (https://github.com/alexa/alexa-smarthome)
 1. Navigate to /sample_lambda/python
 1. Copy the file [alexa_smart_home_message_schema.json](https://github.com/alexa/alexa-smarthome/blob/master/validation_schemas/alexa_smart_home_message_schema.json) into this directory.
-1. Zip all contents of that directory to python.zip
+1. Zip all contents of that directory to python.zip. NOTE: Take care to ensure that the files from /sample_lambda/python appear in the root of your .zip file, not in a nested subfolder.
 
 Now let's setup the Lambda function:
 
