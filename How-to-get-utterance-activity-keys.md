@@ -8,3 +8,5 @@ To get an utterance activity key:
 1. Go to Settings > History
 1. Find the appropriate utterance(s) that had issues, and click into each
 1. Copy the whole URL in the address bar, which includes the utterance activity key
+
+![utterance activity key](https://raw.githubusercontent.com/wiki/alexa/alexa-smarthome/images/utterance-activity-key.jpg)
