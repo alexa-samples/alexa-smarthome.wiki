@@ -1,6 +1,6 @@
 Sometimes, Amazon may ask for the customer ID (CID) for you or someone testing / using your skill, in order to perform debugging or whitelisting.
 
-_**Note** IN STEP 2 & 3: For customers of other regions such as UK, Germany or any other marketplace, replace amazon.com with amazon.co.uk, amazon.de or your respective amazon marketplace domain as needed. Other steps remain the same._
+_**Note** IN STEPS 2 & 3: For customers of other regions such as UK, Germany or any other marketplace, replace amazon.com with amazon.co.uk, amazon.de or your respective amazon marketplace domain as needed. Other steps remain the same._
 
 To get a CID:
 
