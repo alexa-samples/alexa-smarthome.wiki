@@ -27,13 +27,15 @@ Please refer to our [official documentation](https://developer.amazon.com/public
 1. Test
 
 # Setup LWA
+Smart Home skills require that a user completes account linking during skill enablement. This step asks customers to associate their device cloud account with your smart home skill. You will need an OAuth provider in order to implement this process. If you don't already have an OAuth provider, you can use [Login with Amazon](https://login.amazon.com/) (LWA).
 
-We have a good [blog post](https://developer.amazon.com/blogs/alexa/post/Tx4WG410EHXIYQ/five-steps-before-developing-a-smart-home-skill) that describes the process of setting up LWA for the purposes of building this test skill. You can either use your own OAuth provider or use LWA if you don't have one. LWA can also be used for your production skill if you'd like.
+If you decide to use LWA, follow these instructions:
+1. Connect to https://developer.amazon.com/home.html and authenticate with your Amazon credentials.
+2. Click on “Apps & Services”, then “Login with Amazon”
+3. Click on “Create a New Security Profile”
+4. Fill in all three required fields to create your security profile and click “Save”.
+5. Before you complete this step, be sure to click on the link named “Show Client ID and Client Secret” and save these values to a secure location so they're easily available later. You’ll need these values later in a future step.
 
-If you decide to use LWA, follow the instructions in the [blog post](https://developer.amazon.com/blogs/alexa/post/Tx4WG410EHXIYQ/five-steps-before-developing-a-smart-home-skill) under "Step 1". Please ignore the rest of the post as it is out of date. When done, note the following:
-
-* Client ID: 
-* Client Secret: 
 
 # Create the skill
 
