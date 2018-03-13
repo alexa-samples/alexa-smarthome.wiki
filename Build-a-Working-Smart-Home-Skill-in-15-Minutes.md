@@ -30,7 +30,7 @@ Please refer to our [official documentation](https://developer.amazon.com/public
 Smart Home skills require that a user completes account linking during skill enablement. This step asks customers to associate their device cloud account with your smart home skill. You will need an OAuth provider in order to implement this process. If you don't already have an OAuth provider, you can use [Login with Amazon](https://login.amazon.com/) (LWA).
 
 If you decide to use LWA, follow these instructions:
-1. Connect to https://developer.amazon.com/home.html and authenticate with your Amazon credentials.
+1. Connect to https://developer.amazon.com/login.html and authenticate with your Amazon credentials.
 2. Click on “Apps & Services”, then “Login with Amazon”
 3. Click on “Create a New Security Profile”
 4. Fill in all three required fields to create your security profile and click “Save”.
