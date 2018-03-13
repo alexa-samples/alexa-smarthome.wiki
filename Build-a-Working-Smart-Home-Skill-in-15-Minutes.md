@@ -91,11 +91,11 @@ Now let's setup the Lambda function:
 
 Now that you have all the components, let's put everything together. These steps assume you're using LWA for account linking:
 
-1. Go back to https://developer.amazon.com/ and sign in as needed
+1. Go back to https://developer.amazon.com/home.html and sign in as needed
 1. Go to Alexa > Alexa Skills Kit > the test skill you created earlier
 1. In the Configuration tab:
    * Lambda ARN default = enter your Lambda ARN noted from the previous step
-   * Authorization URL = https://www.amazon.com/ap/oa
+   * Authorization URI = https://www.amazon.com/ap/oa
    * Client ID = your client ID from LWA noted in a previous step
    * Scope: profile (click Add Scope first to add)
    * Access Token URI: https://api.amazon.com/auth/o2/token
