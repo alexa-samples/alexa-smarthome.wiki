@@ -1,4 +1,4 @@
-Sometimes, when debugging issues with your skill, you may need to verify that the Amazon/Alexa customer's country setting is correct. This is because Smart Home directives from Alexa may be sent to different Lambda regions depending on the customer's country setting. More details about this [here](https://developer.amazon.com/docs/smarthome/develop-smart-home-skills-in-multiple-languages.html#deploy).
+Sometimes, when debugging issues with your skill, you may need to verify that the Amazon/Alexa customer's country setting is correct. This is because Smart Home (and other domains) directives from Alexa may be sent to different Lambda regions depending on the customer's country setting. More details about this [here](https://developer.amazon.com/docs/smarthome/develop-smart-home-skills-in-multiple-languages.html#deploy).
 
 Note that for customers of other regions such as UK or Germany, replace alexa.amazon.com with alexa.amazon.co.uk or alexa.amazon.de as needed. Other steps remain the same.
 
