@@ -1,6 +1,6 @@
 Sometimes, when debugging issues with your skill, Amazon may ask you to provide utterance activity keys to help pinpoint the exact utterances that failed.
 
-Note that for customers of other regions such as UK or Germany, replace alexa.amazon.com with alexa.amazon.co.uk or alexa.amazon.de as needed. Other steps remain the same.
+_**Note**: For customers of other regions such as UK, Germany or any other marketplace, replace alexa.amazon.com with alexa.amazon.co.uk, alexa.amazon.de or your respective Amazon marketplace domain as needed. Other steps remain the same._
 
 To get an utterance activity key:
 
