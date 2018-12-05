@@ -15,7 +15,7 @@ For the next evolution of our API, we've provided something similar. Instead of 
 We've been able to write one JSON schema file that describes all types of vNext messages you can send. You can test this out immediate by using an online JSON schema validator, such as [JSON Schema Validator](https://www.jsonschemavalidator.net/).
 
 1. Open [JSON Schema Validator](https://www.jsonschemavalidator.net/) in a new browser window
-1. Ensure that you are using "draft-06" on the top right corner
+1. Ensure that you are using "draft-06" on the drop down menu on the top-left side.
 1. Copy the entire alexa_smart_home_message_schema.json schema into the left "Schema" text box. You should see a message below that says "Schema is valid according to draft-06". This means the schema is valid
 1. Now navigate to the [[Sample Messages]] directory and copy any "response" JSON file contents into the right "Document" text box. You should see a message below that says "Document validates against the schema, spec version draft-06". This means the JSON message is valid
 
