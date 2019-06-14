@@ -31,7 +31,7 @@ Smart Home skills require that a user completes account linking during skill ena
 
 If you decide to use LWA, follow these instructions:
 1. Connect to https://developer.amazon.com/login.html and authenticate with your Amazon credentials.
-2. Click on “Apps & Services”, then “Login with Amazon”
+2. Click "Login with Amazon"
 3. Click on “Create a New Security Profile”
 4. Fill in all three required fields to create your security profile and click “Save”.
 5. Before you complete this step, be sure to click on the link named “Show Client ID and Client Secret” and save these values to a secure location so they're easily available later. You’ll need these values later in a future step.
