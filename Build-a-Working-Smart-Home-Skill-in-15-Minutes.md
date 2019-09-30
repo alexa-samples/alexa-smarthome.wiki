@@ -46,12 +46,9 @@ This is super easy! The steps here will provide you with the bare minimum requir
 1. In the Skill Information tab:
    * Skill Type = Smart Home Skill API
    * Name = Test Smart Home Skill (or whatever you want)
-   * Payload Version = v3
-   * Click Save
+   * Click Create Skill
 
-This creates the skill. Note the skill ID near the top, underneath your skill name.
-
-* Skill ID:
+This creates the skill. Note the skill ID which is available under the skill name in the list of Alexa skills, in the skill's Smart Home service endpoint configuration section, and in the skill configuration's URL. 
 
 # Create the Lambda function
 
