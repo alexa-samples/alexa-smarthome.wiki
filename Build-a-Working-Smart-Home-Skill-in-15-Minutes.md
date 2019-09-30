@@ -42,7 +42,7 @@ If you decide to use LWA, follow these instructions:
 This is super easy! The steps here will provide you with the bare minimum required for a working Smart Home skill.
 
 1. Go to https://developer.amazon.com/login.html and sign in
-1. Go to Alexa > Alexa Skills Kit (Get Started) > Add a New Skill
+1. Go to Alexa > Alexa Skills Kit (Get Started) > Create Skill
 1. In the Skill Information tab:
    * Skill Type = Smart Home Skill API
    * Name = Test Smart Home Skill (or whatever you want)
