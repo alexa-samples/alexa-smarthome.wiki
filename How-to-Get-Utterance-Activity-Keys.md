@@ -7,12 +7,12 @@ To get an utterance activity key:
 1. Go to the "Review Voice History" section of your Amazon account: https://www.amazon.com/alexa-privacy/apd/rvh
 2. Open your browser's web developer console by using the following steps:
    * **Firefox:**
-      1. To the right of the address bar, click the hamburger menu
+      1. To the right of the address bar, click the hamburger menu icon (three horizontal lines)
       2. Click **More Tools**
       3. Click **Web Developer Tools**
       4. Click the **Console** tab
    * **Chrome:**
-      1. To the right of the address bar, click the hamburger menu
+      1. To the right of the address bar, click the hamburger menu icon (three horizontal lines)
       2. Click **More Tools**
       3. Click **Developer Tools**
       4. Click the **Console** tab
