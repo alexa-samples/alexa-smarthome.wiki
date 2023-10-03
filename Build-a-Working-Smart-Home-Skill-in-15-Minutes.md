@@ -1,6 +1,6 @@
 # Overview
 
-If you would like to learn everything about building Smart Home skills for Alexa, please review our documentation on [developer.amazon.com](https://developer.amazon.com/alexa/smart-home). You can also jump straight into the [API reference](https://developer.amazon.com/public/solutions/alexa/alexa-skills-kit/docs/smart-home-skill-api-reference), and come back to this GitHub repo for [[Tools and Resources]].
+If you would like to learn everything about building Smart Home skills for Alexa, please review our documentation on [developer.amazon.com](https://developer.amazon.com/alexa/smart-home). You can also jump straight into the [API reference](https://developer.amazon.com/en-US/docs/alexa/device-apis/smart-home-general-apis.html), and come back to this GitHub repo for [[Tools and Resources]].
 
 However, if you follow the next few steps, you can get a working Smart Home skill(en-US) built in about 15 minutes. This skill will introduce you to the basics of Smart Home skills, and give you the foundations upon which you can build support for the rest of our Smart Home APIs, and integrate with your user accounts and actual devices.
 
